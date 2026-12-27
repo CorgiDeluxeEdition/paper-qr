@@ -6,7 +6,7 @@
 
 Paper QR
 
-Last updated 2026-12-23
+Last updated 2026-12-26
 
 <strong>In short:</strong> codes are made and checked on your device. Paper QR has no account, ads or tracking and sends nothing to the developer. It asks to add to Photos only when you save an image there.
 
@@ -16,13 +16,13 @@ Paper QR stores what you save: your codes with their names, contents and look, l
 
 ### Pictures and contacts
 
-To check a code, you choose one picture with Apple’s photo picker or paste one. It is read on this device and not kept. The app does not use the camera, and it never opens the address in a code. If you choose Save Image for a PNG, iOS asks to let Paper QR add that picture to Photos. It cannot see your other photos.
+To check a code, you choose one picture with Apple’s photo picker or paste one. It is read on this device and not kept. The app does not use the camera, and it never opens the address in a code. If you choose Save Image for a PNG, iOS asks to let Paper QR add that picture to Photos. It cannot see your other photos. A photo you pick for a printable sign is used on that sign only, and the app keeps no copy of it.
 
 <strong>Fill in from Contacts</strong> opens Apple’s own list. Only the person you tap is read, the details stay on your device, and only the ones you leave switched on go into the code. Anyone who gets a code or a printed label can read what is in it.
 
 ### Sharing and services
 
-A PNG, PDF, SVG or backup file goes where you send it, and whoever receives it can read it. A backup file holds everything in your library, Wi-Fi passwords included. The index of a label sheet leaves Wi-Fi passwords out unless you switch them on. Apple handles purchases, restores and your private iCloud under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. Paper QR has no server.
+A PNG, PDF, SVG or backup file goes where you send it, a printed page to the printer you choose, and whoever receives it can read it. A backup file holds everything in your library, Wi-Fi passwords included. The index of a label sheet leaves Wi-Fi passwords out unless you switch them on. Apple handles purchases, restores and your private iCloud under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. Paper QR has no server.
 
 So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
 
